@@ -1,16 +1,22 @@
 {
-  "name": "monorepo",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.30.0",
-  "devDependencies": {
-    "@biomejs/biome": "2.4.2"
-  }
+	"private": "true",
+	"name": "monorepo",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build:all": "pnpm -r build",
+		"build:web": "pnpm --filter=web build",
+		"build:library": "pnpm --filter=library build",
+		"dev:all": "pnpm -r --parallel dev",
+		"dev:web": "pnpm --filter=web dev",
+		"dev:library": "pnpm --filter=library dev"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.30.0",
+	"devDependencies": {
+		"@biomejs/biome": "2.4.2"
+	}
 }
